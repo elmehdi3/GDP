@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "830323360375",
+    "project_id": "gdpj-847d3",
+    "storage_bucket": "gdpj-847d3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:830323360375:android:caa6ce459b7b8ba27e3c72",
+        "android_client_info": {
+          "package_name": "com.example.gdp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAIaTiHE6F4Lsvq40qrrZ1-h9zlVwFEHGY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
